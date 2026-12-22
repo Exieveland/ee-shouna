@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download updated game
         run: |
-          curl -fsSL --retry 3 --max-time 600 -o index.html.new "https://aka.doubaocdn.com/s/le7BqbNCmI"
+          curl -fsSL --retry 3 --max-time 600 -o index.html.new "https://raw.githubusercontent.com/Exieveland/exieveland.github.io/main/ee-shouna/index.html"
           mv index.html.new index.html
           ls -l index.html
       - name: Commit
